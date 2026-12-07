@@ -1,0 +1,15 @@
+# revision: the Ækeynox version to build
+#   - a release tag (vX.Y.Z-alpha.N): https://github.com/bitxikeria/zmk-config-aekeynox/releases
+#   - main for the latest changes (edge)
+
+manifest:
+  remotes:
+    - name: OneDeadKey
+      url-base: https://github.com/bitxikeria
+  projects:
+    - name: zmk-config-aekeynox
+      remote: OneDeadKey
+      revision: v1.1.0-alpha.1
+      import: config/west.yml
+  self:
+    path: config
