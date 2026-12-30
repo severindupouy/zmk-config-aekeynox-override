@@ -1,4 +1,16 @@
 #include "settings.h" // your options
+
+// Outer keys, identical on every layer: mic mute on the top left, volume up/down on the right.
+// Linux maps F20 to XF86AudioMicMute.
+#define SELENIUM_KEYMAP_BINDINGS(LOUT1, LROW1, RROW1, ROUT1, \
+                                 LOUT2, LROW2, RROW2, ROUT2, \
+                                 LOUT3, LROW3, RROW3, ROUT3, \
+                                 LT1, LT2, LT3, RT3, RT2, RT1) \
+    &kp F20 LROW1 RROW1 &kp C_VOL_UP \
+    LOUT2 LROW2 RROW2 &kp C_VOL_DN \
+    LOUT3 LROW3 RROW3 ROUT3 \
+    LT1 LT2 LT3 RT3 RT2 RT1
+
 #include <aekeynox/selenium.keymap>
 
 // Symbols + left tucked thumb opens NumRow, so both NavNum (home thumbs) and NumRow are reachable.
