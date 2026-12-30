@@ -1,2 +1,14 @@
 #include "settings.h" // your options
 #include <aekeynox/selenium.keymap>
+
+// Symbols + left tucked thumb opens NumRow, so both NavNum (home thumbs) and NumRow are reachable.
+// This is a copy of symbols_layer from <aekeynox/selenium.keymap>, where only that thumb key differs:
+// compare the two when changing the Ækeynox revision in west.yml.
+&symbols_layer {
+  bindings = <SELENIUM_KEYMAP_BINDINGS(
+    &trans  ,  S_CARET S_LT    S_GT    S_DLLR  S_PRCNT   ,   S_AT    S_AMPS  S_STAR  S_SQT   S_GRAVE  ,  &trans ,
+    &trans  ,  S_LBRC  S_LPAR  S_RPAR  S_RBRC  S_EQUAL   ,   S_BSLH  S_PLUS  S_MINUS S_FSLH  S_DQT    ,  &trans ,
+    &trans  ,  S_TILDE S_LBKT  S_RBKT  S_UNDER S_HASH    ,   S_PIPE  S_EXCL  S_SEMI  S_COLON S_QMARK  ,  &trans ,
+         &EZ_SL(NUM_ROW_LAYER) , &kp SPACE , &kp ENTER   ,   &trans ,  &trans ,  &trans
+  )>;
+};
